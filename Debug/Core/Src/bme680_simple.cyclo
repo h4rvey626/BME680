@@ -1,0 +1,2 @@
+../Core/Src/bme680_simple.c:21:8:bme680_direct_init	4
+../Core/Src/bme680_simple.c:101:8:bme680_direct_read	12

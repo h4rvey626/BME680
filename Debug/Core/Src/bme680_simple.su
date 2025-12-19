@@ -1,0 +1,2 @@
+../Core/Src/bme680_simple.c:21:8:bme680_direct_init	432	static
+../Core/Src/bme680_simple.c:101:8:bme680_direct_read	560	static

@@ -1,0 +1,10 @@
+../Core/Src/bsec_integration.c:128:30:bme68x_bsec_update_subscription	1
+../Core/Src/bsec_integration.c:179:20:bsec_iot_init	8
+../Core/Src/bsec_integration.c:252:30:bme68x_bsec_process_data	14
+../Core/Src/bsec_integration.c:342:9:processData	12
+../Core/Src/bsec_integration.c:419:10:getMeasDur	2
+../Core/Src/bsec_integration.c:434:6:setBme68xConfigParallel	5
+../Core/Src/bsec_integration.c:477:6:setBme68xConfigForced	5
+../Core/Src/bsec_integration.c:519:9:getData	4
+../Core/Src/bsec_integration.c:560:6:bsec_iot_loop	22
+../Core/Src/bsec_integration.c:676:6:allocateMemory	1

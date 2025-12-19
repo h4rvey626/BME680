@@ -1,0 +1,9 @@
+../Core/Src/main.c:131:5:main	48	static
+../Core/Src/main.c:235:6:SystemClock_Config	88	static
+../Core/Src/main.c:281:6:dwt_init	4	static
+../Core/Src/main.c:291:6:uart_printf	16	static
+../Core/Src/main.c:303:6:debug_print	544	static
+../Core/Src/main.c:380:13:checkIaqSensorStatus	8	static
+../Core/Src/main.c:398:13:updateState	16	static
+../Core/Src/main.c:413:13:print_bsec_outputs	200	static
+../Core/Src/main.c:432:6:Error_Handler	8	static,ignoring_inline_asm

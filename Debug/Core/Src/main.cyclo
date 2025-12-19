@@ -1,0 +1,9 @@
+../Core/Src/main.c:131:5:main	3
+../Core/Src/main.c:235:6:SystemClock_Config	3
+../Core/Src/main.c:281:6:dwt_init	1
+../Core/Src/main.c:291:6:uart_printf	1
+../Core/Src/main.c:303:6:debug_print	1
+../Core/Src/main.c:380:13:checkIaqSensorStatus	5
+../Core/Src/main.c:398:13:updateState	5
+../Core/Src/main.c:413:13:print_bsec_outputs	3
+../Core/Src/main.c:432:6:Error_Handler	1
